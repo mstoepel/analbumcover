@@ -1,0 +1,40 @@
+seed: 42
+
+data:
+  manifest_path: data/manifest.csv
+  covers_root: data/covers
+  image_size: 224
+  batch_size: 32
+  num_workers: 4
+  train_frac: 0.70
+  val_frac: 0.15
+  test_frac: 0.15
+
+genres:
+  - metal
+  - rock
+  - pop
+  - hip-hop
+  - jazz
+  - classical
+  - electronic
+  - country
+  - r-n-b
+  - folk
+
+fetch:
+  albums_per_genre: 500
+
+model:
+  name: resnet50
+  pretrained: true
+
+train:
+  epochs_head: 5
+  epochs_finetune: 15
+  lr_head: 1.0e-3
+  lr_finetune: 1.0e-4
+  weight_decay: 1.0e-4
+  output_dir: models
+  checkpoint_name: best.pt
+  log_csv: training_log.csv

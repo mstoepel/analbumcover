@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Virtual envs
+.venv/
+venv/
+
+# Secrets
+.env
+
+# Generated artifacts
+data/
+models/
+*.pt
+*.h5
+
+# OS / editor cruft
+.DS_Store
+.idea/
+.vscode/
